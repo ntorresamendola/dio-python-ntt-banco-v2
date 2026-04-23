@@ -229,7 +229,7 @@ def exibir_info_usuario(usuario: dict, contas: list) -> bool:
         print("Usuário  inválido")
         return False
     
-if __name__ == "main":
+if __name__ == "__main__":
     while True:
 
         opcao = input(menu)
